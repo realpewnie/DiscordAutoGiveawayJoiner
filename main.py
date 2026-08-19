@@ -2,6 +2,9 @@ import discord
 import random
 import asyncio
 
+reaction_time_min = 5
+reaction_time_max = 10
+
 giveaway_bot_ids = [
     294882584201003009, #giveawaybot
     1539636457067774073, #dyno
@@ -22,7 +25,7 @@ class MyClient(discord.Client):
                         if isinstance(item, discord.Button):
                             try:
                                 x = int(item.label)
-                                await asyncio.sleep(random.uniform(5, 10))
+                                await asyncio.sleep(random.uniform(reaction_time_min, reaction_time_max))
                                 await item.click()
                                 return
                             except (ValueError, TypeError):
@@ -34,7 +37,7 @@ class MyClient(discord.Client):
                     for item in component.children:
                         if isinstance(item, discord.Button):
                             if str(item.emoji) == "🎉":
-                                await asyncio.sleep(random.uniform(5, 10))
+                                await asyncio.sleep(random.uniform(reaction_time_min, reaction_time_max))
                                 await item.click()
                                 return
 
