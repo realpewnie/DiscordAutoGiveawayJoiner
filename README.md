@@ -2,10 +2,11 @@
 
 # Simple Discord Auto Giveaway Joiner
 
-### Features
+###### Features
 
 - Automatically joins giveaways
-- Supports most giveaway bots if you add their IDs
+- Add support for giveaway bots by simply adding their IDs
+- Supports multiple giveaway bots
 - Configurable reaction delay
 
 ### How to Use
@@ -14,7 +15,7 @@
 - Add your Discord user token at the end of `main.py`
 - Start the self-bot: `py main.py`
 
-### How to Add a Giveaway Bot
+### Adding a Giveaway Bot
 
 - At the beginning of `main.py`, there is a list containing the giveaway bots I have encountered.
 - Add the ID of the giveaway bot you want to use to the end of the list.
